@@ -14,3 +14,8 @@ dependencies = [
 
 [project.scripts]
 cfb-data = "cfb_data:main"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
